@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Jorge",
+    "telefono": "2494349129"
+  },
+  {
+    "id": 2,
+    "nombre": "Maria",
+    "telefono": "2494669402"
+  },
+  {
+    "id": 3,
+    "nombre": "Dora",
+    "telefono": "2494762890"
+  }
+]

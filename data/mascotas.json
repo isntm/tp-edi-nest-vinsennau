@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Beto",
+    "especie": "perro",
+    "duenioId": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Sofia",
+    "especie": "perro",
+    "duenioId": 2
+  },
+  {
+    "id": 3,
+    "nombre": "Dena",
+    "especie": "gato",
+    "duenioId": 3
+  }
+]
